@@ -56,3 +56,9 @@ Seed admin login:
 
 - Email: `admin@studentmart.test`
 - Password: `admin123`
+
+## Live Deployment
+
+This project needs a Node.js host and PostgreSQL database, so it will not run as a full app on GitHub Pages.
+
+Use **Vercel + hosted PostgreSQL** for a live public demo. See [DEPLOYMENT.md](./DEPLOYMENT.md).
